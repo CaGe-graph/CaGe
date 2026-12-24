@@ -54,9 +54,10 @@ struct _shell {
 	//Therefore we already fix the following arrays to there maximum length. Otherwise they
 	//will often need to be freed and reallocated.
 
-	//there are at most five break-edges in a pseudoconvex patch
+	//there are at most five break-edges in a pseudoconvex patch with pentagons, and
+	//six once all pentagons have been placed
 	 //we store the number of the face in the shell
-	int breakEdge2FaceNumber[5];
+	int breakEdge2FaceNumber[6];
 	
 	//there are at most five break-edges, so at most 4 extra starting points
 	int startingPoint2BreakEdge[4];

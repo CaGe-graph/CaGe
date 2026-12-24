@@ -399,11 +399,11 @@ boolean checkShellCanonicity(PATCH *patch, SHELL *shell, SHELL *nextShell, int n
     }
 
     //Finally we also calculate the maps startingPoint2FaceNumber and mirrorStartingPoint2FaceNumber
-    for (i = 0; i < shell->nrOfPossibleStartingPoints; i++) {
+    for (i = 0; i < nextShell->nrOfPossibleStartingPoints; i++) {
         nextShell->startingPoint2FaceNumber[i] =
                 nextShell->breakEdge2FaceNumber[nextShell->startingPoint2BreakEdge[i]];
     }
-    for (i = 0; i < shell->nrOfPossibleMirrorStartingPoints; i++) {
+    for (i = 0; i < nextShell->nrOfPossibleMirrorStartingPoints; i++) {
         nextShell->mirrorStartingPoint2FaceNumber[i] =
                 nextShell->breakEdge2FaceNumber[nextShell->mirrorStartingPoint2BreakEdge[i]];
     }

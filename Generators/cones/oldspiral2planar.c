@@ -107,8 +107,8 @@ int *EDGEsToPlanarGraph(EDGE *start, int maxVertex) {
 
     for (i = 0; i < maxVertex + 1; i++) marker[i] = 0;
 
-    EDGE *edges[maxVertex][3];
-    for (i = 0; i < maxVertex; i++) {
+    EDGE *edges[maxVertex + 1][3];
+    for (i = 0; i < maxVertex + 1; i++) {
         for (j=0; j<3; j++){
             edges[i][j]=NULL;
         }
